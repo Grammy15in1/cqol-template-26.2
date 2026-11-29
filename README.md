@@ -1,5 +1,8 @@
 # cqol
 
+file download (.jar)
+https://github.com/Grammy15in1/cqol-template-26.2/releases/download/v1.0.0/cqol-1.0.0.jar
+
 A client-side Quality of Life Fabric mod for **Minecraft 26.2**.
 
 ## Requirements
