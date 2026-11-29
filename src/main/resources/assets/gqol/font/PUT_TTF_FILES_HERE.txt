@@ -1,0 +1,3 @@
+Put the .ttf files here with EXACTLY these names (lowercase): roboto.ttf, opensans.ttf, lato.ttf, montserrat.ttf, inter.ttf, poppins.ttf, nunito.ttf, notosans.ttf, firasans.ttf, sourcesans.ttf, arimo.ttf, jetbrainsmono.ttf, arial.ttf, segoeui.ttf, verdana.ttf, tahoma.ttf, calibri.ttf, consolas.ttf
+Only the fonts whose .ttf is present appear in the in-game font selector.
+Tweak look: edit "size" (bigger = larger text) and "shift" [x, y] in the matching .json.
