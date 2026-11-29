@@ -1,13 +1,6 @@
-# gqol
+# cqol
 
 A client-side Quality of Life Fabric mod for **Minecraft 26.2**.
-
-## Features
-
-* **Aspect Ratio Stretching** – Customize world projection aspect ratio.
-* **Container GUI Scaling** – Scale container screens independently while keeping the HUD at its original scale.
-* **HUD Visual Presets** – Customize scoreboard and hotbar styling.
-* **Visual & Rendering Tweaks** – Improvements for fonts, held items, player nametags, and the tab list.
 
 ## Requirements
 
