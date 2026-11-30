@@ -65,7 +65,9 @@ public class ViewModelScreen extends Screen {
     }
 
     private static boolean rightDown() {
-        return org.lwjgl.glfw.GLFW.glfwGetMouseButton(org.lwjgl.glfw.GLFW.glfwGetCurrentContext(),
+        var win = net.minecraft.client.Minecraft.getInstance().getWindow();
+        long w = win != null ? win.handle() : 0L;
+        return w != 0L && org.lwjgl.glfw.GLFW.glfwGetMouseButton(w,
                 org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_RIGHT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
     }
 

@@ -1,11 +1,17 @@
 package grami.qol.client;
 
+import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import org.lwjgl.glfw.GLFW;
 
 /** Small helpers for colours, easing and menu drawing. */
 final class UiKit {
     private UiKit() {}
+
+    private static long windowHandle() {
+        var win = Minecraft.getInstance().getWindow();
+        return win != null ? win.handle() : 0L;
+    }
 
     static float clamp01(float v) { return v < 0f ? 0f : Math.min(v, 1f); }
 
@@ -38,18 +44,21 @@ final class UiKit {
     }
 
     static boolean shiftDown() {
-        long w = GLFW.glfwGetCurrentContext();
+        long w = windowHandle();
+        if (w == 0L) return false;
         return GLFW.glfwGetKey(w, GLFW.GLFW_KEY_LEFT_SHIFT) == GLFW.GLFW_PRESS
                 || GLFW.glfwGetKey(w, GLFW.GLFW_KEY_RIGHT_SHIFT) == GLFW.GLFW_PRESS;
     }
 
     static boolean leftDown() {
-        long w = GLFW.glfwGetCurrentContext();
+        long w = windowHandle();
+        if (w == 0L) return false;
         return GLFW.glfwGetMouseButton(w, GLFW.GLFW_MOUSE_BUTTON_LEFT) == GLFW.GLFW_PRESS;
     }
 
     static boolean ctrlDown() {
-        long w = GLFW.glfwGetCurrentContext();
+        long w = windowHandle();
+        if (w == 0L) return false;
         return GLFW.glfwGetKey(w, GLFW.GLFW_KEY_LEFT_CONTROL) == GLFW.GLFW_PRESS
                 || GLFW.glfwGetKey(w, GLFW.GLFW_KEY_RIGHT_CONTROL) == GLFW.GLFW_PRESS;
     }
